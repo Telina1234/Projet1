@@ -1,4 +1,4 @@
-# Resume du travail
+Resume du travail
 
 ## 1. Dependances necessaires dans IntelliJ IDEA
 
